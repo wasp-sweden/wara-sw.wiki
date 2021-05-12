@@ -10,4 +10,4 @@ It is possible for students to directly apply for a quota of calculation resourc
 
 2. [HOPS](https://hops.erdc.ericsson.net/hopsworks)
 
-Ericsson is running a platform called HOPS that provides GPU resources for machine learning. Robert Marklund <robert.marklund@ericsson.com> is responsible for operating it and may give you some initial support. If anyone has used this HOPS before, you are welcome to add more details in this section.
+Ericsson is running a platform called HOPS that provides GPU resources for machine learning. [Robert Marklund](mailto:robert.marklund@ericsson.com) is responsible for operating it and may give you some initial support. If anyone has used this HOPS before, you are welcome to add more details in this section.
