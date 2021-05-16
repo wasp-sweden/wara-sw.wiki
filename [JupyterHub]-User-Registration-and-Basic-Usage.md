@@ -10,7 +10,7 @@ This JupyterHub cluster uses a [GitHub OAuth App](https://docs.github.com/en/dev
 
 Click the button `Sign in with GitHub`, then on the authorization page click the green button `Authorize wara-sw-jupyter`. You will be redirected to the home page of your Jupyter Notebook after a few seconds.
 
-Every authorized user has `5Gb` permanent storage for their notebooks. You can organize the files on the home page. Click a file to open the Jupyter Notebook editor and run your code.
+Every authorized user has `10Gb` permanent storage for their notebooks. You can organize the files on the home page. Click a file to open the Jupyter Notebook editor and run your code.
 
 ## Regarding The Security to Handle Highly Sensitive Data
 
