@@ -36,3 +36,8 @@ conda install pytorch torchvision torchaudio cudatoolkit=11.1 -c pytorch -c nvid
 # Install your new running environment so that it can be found on the webpage
 python -m ipykernel install --user --name=testenv
 ```
+
+### Notes
+
+- The self-defined kernels also takes your storage. The maximum amount of storage per user is `10Gi` now (was `5Gi` before).
+- Our current backup strategy does not include the `.cache` folder and the `.my-conda-envs` folder. If your running environment is complicated to be set up, it is good to have some documents about the commands as a backup.
