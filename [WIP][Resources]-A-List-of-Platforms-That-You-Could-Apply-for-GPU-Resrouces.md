@@ -6,7 +6,7 @@ The Swedish National Infrastructure for Computing (SNIC) is a national research 
 
 Details about applications can be found here: https://snic.se/allocations/
 
-It is possible for students to directly apply for a quota of calculation resources on SNIC. You can also discuss with your supervisor and apply for a project with larger research scope. More specifically, if you would like to apply for GPU resources you are recommended to try [SNIC AI/ML](https://snic.se/allocations/snic-ai-ml/).
+It is possible for students to directly apply for a quota of calculation resources on SNIC. You can also discuss with your supervisor and apply for a project with larger research scope. More specifically, if you would like to apply for GPU resources you are recommended to try [SNIC AI/ML](https://snic.se/allocations/snic-ai-ml/) and [Berzelius](https://wasp-sweden.org/supercomputer-berzelius-now-available/).
 
 2. [HOPS](https://hops.erdc.ericsson.net/hopsworks)
 
